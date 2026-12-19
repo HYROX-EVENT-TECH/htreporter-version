@@ -1,6 +1,6 @@
 # htreporter-version — Roadmap
 
-**Last updated**: 2026-12-19 (README says why there is no CI)
+**Last updated**: 2026-12-20 (CI checks the format of version.csv)
 
 _Draft by Claude from this repository. Not yet reviewed by the owner._
 
@@ -22,7 +22,7 @@ version, now `1.11.0`. Release commits update it, so no new features are planned
 
 - **2026-11-23** — minimum version set to 1.11.0 (commit `620e0dd`)
 - **2026-12-13** — Renovate (dependency update bot) settings added (PR #1)
-- **2026-12-19** — README says why this repository has no CI
+- **2026-12-20** — CI checks the format of `version.csv` on every pull request and push
 
 ## Now
 
