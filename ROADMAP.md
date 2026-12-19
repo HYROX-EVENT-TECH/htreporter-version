@@ -1,6 +1,6 @@
 # htreporter-version — Roadmap
 
-**Last updated**: 2026-12-14 (first roadmap)
+**Last updated**: 2026-12-20 (CI checks the format of version.csv)
 
 _Draft by Claude from this repository. Not yet reviewed by the owner._
 
@@ -14,7 +14,7 @@ version, now `1.11.0`. Release commits update it, so no new features are planned
 | **Owner** | Rohan |
 | **Status** | active |
 | **Last release** | None: this repository has no tag and no GitHub release |
-| **Files** | `version.csv`, `renovate.json` |
+| **Files** | `version.csv`, `renovate.json`, `README.md` |
 | **Points at** | `min_version,1.11.0` (commit `620e0dd`, 2026-11-23) |
 | **Next milestone** | **The next update of `version.csv` for an HT-Reporter release** |
 
@@ -22,6 +22,7 @@ version, now `1.11.0`. Release commits update it, so no new features are planned
 
 - **2026-11-23** — minimum version set to 1.11.0 (commit `620e0dd`)
 - **2026-12-13** — Renovate (dependency update bot) settings added (PR #1)
+- **2026-12-20** — CI checks the format of `version.csv` on every pull request and push
 
 ## Now
 
@@ -29,7 +30,7 @@ version, now `1.11.0`. Release commits update it, so no new features are planned
 
 ## Next
 
-1. Add a short `README.md` that says what `version.csv` is for (there is none)
+1. No step beyond that is planned for the pointer
 
 ## Later
 
